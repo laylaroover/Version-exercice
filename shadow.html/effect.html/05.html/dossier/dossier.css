@@ -1,0 +1,110 @@
+/*  .cont{
+
+width: 100%;
+height: 300px;
+background: rgb(130, 91, 169);
+
+}
+
+
+.box {  
+  
+width: 50px;
+height: 50px;
+}
+
+
+.box1{
+background: wheat;
+float: left;
+
+
+}
+
+
+.box2{
+
+ background: aquamarine;
+float: right;
+
+}
+
+.box3{
+
+background: rgb(174, 78, 78);
+float: right;
+}
+
+
+
+
+.box4{
+
+background: rgb(192, 194, 42);
+
+}
+
+.cont1::after,
+.cont1::before {
+content: "";
+display: table;
+clear: both;
+}
+.cont1 .colonne{
+float: left;
+width: 25%;
+
+}
+
+.cont2::after,
+.cont2::before{
+content: "";
+display: table;
+clear: both;
+}
+.cont2 .colonne{
+width: 25%;
+}
+
+.cont3 .col2
+.cont4 .col4{
+float: right;
+width: 25%;
+clear: right;
+
+
+}  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
